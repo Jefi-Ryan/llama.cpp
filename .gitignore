@@ -29,7 +29,6 @@
 .idea/
 .swiftpm
 .vs/
-.vscode/
 nppBackup
 
 
@@ -121,3 +120,5 @@ poetry.toml
 
 # Scripts
 !/scripts/install-oneapi.bat
+config.bat
+node_modules
